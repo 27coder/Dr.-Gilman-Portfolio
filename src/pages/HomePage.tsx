@@ -1,4 +1,5 @@
 import { ArrowRight } from 'lucide-react';
+import headshotImg from '../assets/headshot.jpg';
 import type { PageId } from '../types';
 
 interface HomePageProps {
@@ -109,10 +110,12 @@ export function HomePage({ onNavigate }: HomePageProps) {
         <div className="grid items-start gap-10 border border-[#DCD8CF] bg-white p-6 sm:p-10 md:grid-cols-12">
           <div className="md:col-span-4">
             <figure className="mx-auto max-w-xs">
-              <div className="flex aspect-[4/5] items-center justify-center border border-[#DCD8CF] bg-[#F7F5F0] p-6 text-center">
-                <p className="text-xs text-stone-500">
-                  Candidate headshot placeholder
-                </p>
+              <div className="aspect-[4/5] overflow-hidden border border-[#DCD8CF] bg-[#F7F5F0]">
+                <img
+                  src={headshotImg}
+                  alt="Donald F. Gilman, PhD"
+                  className="h-full w-full object-cover object-top"
+                />
               </div>
               <figcaption className="mt-2.5 text-xs text-stone-500">
                 Donald F. Gilman, PhD
