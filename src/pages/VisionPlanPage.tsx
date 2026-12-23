@@ -14,7 +14,7 @@ const ROADMAP_PHASES = [
       'Launch and expand the Innovative Learning and Career Academy; grow dual enrollment, industry certifications, and career pathways with ABAC, the University of Georgia Tifton Campus, Southern Regional Technical College, and local employers; scale responsible AI training and educator support.',
   },
   {
-    phase: 'Year 4: Sustainability',
+    phase: 'Year 5: Sustainability',
     title: 'System of Choice in South Georgia',
     description:
       'Sustain measurable gains in student achievement and graduation outcomes; become a regional magnet for recruiting, developing, and retaining high-quality educators; establish Tift County Schools as a recognized model for rural K–12 innovation and career readiness.',
@@ -75,7 +75,7 @@ export function VisionPlanPage() {
       <PageBanner
         eyebrow="Vision & Plan"
         title="Positioning Tift County Schools as a System of Choice"
-        subtitle="A practical, student-centered 3–4 year roadmap grounded in measurable achievement, fiscal stewardship, and career-ready innovation."
+        subtitle="A practical, student-centered 5-year roadmap grounded in measurable achievement, fiscal stewardship, and career-ready innovation."
       />
 
       {/* Definition of a Great School System */}
@@ -126,11 +126,11 @@ export function VisionPlanPage() {
         </div>
       </section>
 
-      {/* 3–4 Year Strategic Roadmap */}
+      {/* 5-Year Strategic Roadmap */}
       <section className="border-y border-[#DCD8CF] bg-white py-14">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <h2 className="font-serif-display text-2xl font-bold tracking-tight text-[#0F2537] sm:text-3xl">
-            3–4 Year Strategic Roadmap
+            5-Year Strategic Roadmap
           </h2>
 
           <div className="mt-8 grid gap-8 lg:grid-cols-3">

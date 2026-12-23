@@ -96,7 +96,7 @@ export function CredentialsPage({ onNavigate }: CredentialsPageProps) {
       targetPage: 'ai-education',
     },
     {
-      label: '3–4 Year Strategic Plan & Definition of a Great School System',
+      label: '5-Year Strategic Plan & Definition of a Great School System',
       note: 'View Vision & Plan page',
       targetPage: 'vision-plan',
     },

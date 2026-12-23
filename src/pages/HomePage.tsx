@@ -38,7 +38,7 @@ const QUICK_LINKS: {
   cta: string;
 }[] = [
   {
-    title: '3–4 Year Strategic Plan',
+    title: '5-Year Strategic Plan',
     description:
       'A roadmap to position Tift County Schools as a school system of choice in South Georgia, featuring the proposed Innovative Learning and Career Academy.',
     target: 'vision-plan',
@@ -83,7 +83,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
                 onClick={() => onNavigate('vision-plan')}
                 className="inline-flex items-center gap-2 bg-amber-400 px-5 py-2.5 text-sm font-semibold text-[#0F2537] transition-colors hover:bg-amber-300"
               >
-                View 3–4 Year Plan
+                View 5-Year Plan
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </button>
               <button
