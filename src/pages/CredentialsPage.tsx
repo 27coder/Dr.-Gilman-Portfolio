@@ -83,7 +83,7 @@ export function CredentialsPage({ onNavigate }: CredentialsPageProps) {
     { label: 'Georgia Educator Certification', note: 'Link PDF from Drive' },
     {
       label: 'Three Professional References',
-      note: 'Letters of recommendation on file (including Rep. Bill Yearta, District 152)',
+      note: 'Letters of recommendation available below',
     },
     {
       label: 'Published Articles & Presentations (last 3 years)',
@@ -169,6 +169,49 @@ export function CredentialsPage({ onNavigate }: CredentialsPageProps) {
                     </span>
                   )}
                 </div>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      {/* Letters of Recommendation */}
+      <section className="mx-auto max-w-6xl px-4 pb-12 sm:px-6 lg:px-8">
+        <div className="border border-[#DCD8CF] bg-white p-6 sm:p-8">
+          <h2 className="font-serif-display border-b border-[#DCD8CF] pb-3 text-2xl font-bold text-[#0F2537]">
+            Letters of Recommendation
+          </h2>
+          <ul className="mt-2 divide-y divide-[#DCD8CF]">
+            {[
+              {
+                title: 'Representative Bill Yearta (District 152, Georgia House of Representatives)',
+                href: './recommendations/Yearta_Rec.pdf',
+              },
+              {
+                title: 'Letter of Recommendation — Williams',
+                href: './recommendations/Williams_Rec.pdf',
+              },
+              {
+                title: 'Letter of Recommendation — GLASS',
+                href: './recommendations/GLASS_Rec.pdf',
+              },
+            ].map((rec) => (
+              <li
+                key={rec.href}
+                className="flex flex-col justify-between gap-2 py-4 sm:flex-row sm:items-center"
+              >
+                <span className="text-sm font-semibold text-[#0F2537] sm:text-base">
+                  {rec.title}
+                </span>
+                <a
+                  href={rec.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 text-xs font-semibold text-amber-800 underline decoration-amber-700/40 underline-offset-4 hover:text-[#0F2537] sm:text-sm"
+                >
+                  View PDF
+                  <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                </a>
               </li>
             ))}
           </ul>
