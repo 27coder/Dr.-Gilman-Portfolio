@@ -83,7 +83,7 @@ export function CredentialsPage({ onNavigate }: CredentialsPageProps) {
     { label: 'Georgia Educator Certification', note: 'Link PDF from Drive' },
     {
       label: 'Three Professional References',
-      note: 'Available upon request / submitted directly',
+      note: 'Letters of recommendation on file (including Rep. Bill Yearta, District 152)',
     },
     {
       label: 'Published Articles & Presentations (last 3 years)',
@@ -111,7 +111,7 @@ export function CredentialsPage({ onNavigate }: CredentialsPageProps) {
       <PageBanner
         eyebrow="Credentials"
         title="Credentials, Experience & Application Packet"
-        subtitle="19 years of educational leadership, Tier II Georgia certification, and a complete superintendent application checklist."
+        subtitle="24 years of educational experience, Tier II Georgia certification, and a complete superintendent application checklist."
       />
 
       {/* Application Checklist */}

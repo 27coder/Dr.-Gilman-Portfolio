@@ -40,7 +40,7 @@ const QUICK_LINKS: {
   {
     title: '5-Year Strategic Plan',
     description:
-      'A roadmap to position Tift County Schools as a school system of choice in South Georgia, featuring the proposed Innovative Learning and Career Academy.',
+      'A 5-year framework (FY27–FY31) grounded in stability and growth to position Tift County Schools as a school system of choice in South Georgia, featuring the proposed Blue Devil Innovation Academy.',
     target: 'vision-plan',
     cta: 'Explore Vision & Plan',
   },
@@ -128,16 +128,16 @@ export function HomePage({ onNavigate }: HomePageProps) {
               Systematic, Student-Centered, Results-Driven Leadership
             </h2>
             <p className="mt-4 text-base leading-relaxed text-stone-700 sm:text-lg">
-              Accomplished and diversely qualified educator with 19 years of
+              Accomplished and diversely qualified educator with 24 years of
               educational leadership and agricultural education experience,
-              bringing a systematic, student-centered, and results-driven
-              approach to school leadership. Proficient in federal, state, and
-              local budget management, policy compliance, stakeholder
-              collaboration, and legislative/public policy processes. As CTAE
-              Director, helped launch Tift County High School’s artificial
-              intelligence pathway and supported initiatives that use AI
-              responsibly to build student skills and prepare students for
-              careers.
+              bringing a leadership philosophy centered on stability and growth.
+              Proficient in federal, state, and local budget management, policy
+              compliance, stakeholder collaboration, and legislative/public
+              policy processes. Documented results include raising CTAE
+              End-of-Pathway Assessment passing rates from 34.9% to 64.16% in
+              Sumter County and from 41.29% to 80.8% in Tift County, while
+              helping launch Tift County High School’s artificial intelligence
+              pathway.
             </p>
           </div>
         </div>

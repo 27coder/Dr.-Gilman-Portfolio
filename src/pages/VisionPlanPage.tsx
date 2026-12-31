@@ -2,22 +2,34 @@ import { PageBanner } from '../components/PageBanner';
 
 const ROADMAP_PHASES = [
   {
-    phase: 'Year 1: Foundation',
-    title: 'Listen, Align & Stabilize',
+    phase: 'FY27 (Year 1)',
+    title: 'Ensure Stability and Establish Direction',
     description:
-      'Deepen relationships with the Board, staff, families, churches, civic groups, and media; audit academic and CTAE programs; communicate the budget, millage, and ESPLOST in plain language; reinforce safety, facilities, and transportation operations.',
+      'Preserve effective existing initiatives, evaluate organizational strengths and weaknesses, strengthen leadership continuity and stakeholder relationships, establish performance baselines, and conduct feasibility studies for signature initiatives.',
   },
   {
-    phase: 'Years 2–3: Expansion',
-    title: 'Build & Scale Pathways',
+    phase: 'FY28 (Year 2)',
+    title: 'Build Capacity and Accelerate Growth',
     description:
-      'Launch and expand the Innovative Learning and Career Academy; grow dual enrollment, industry certifications, and career pathways with ABAC, the University of Georgia Tifton Campus, Southern Regional Technical College, and local employers; scale responsible AI training and educator support.',
+      'Strengthen instructional practices and MTSS implementation, expand advanced learning and career-connected opportunities, pilot AI integration, strengthen leadership succession planning, and develop partnerships for the Innovation Academy.',
   },
   {
-    phase: 'Year 5: Sustainability',
-    title: 'System of Choice in South Georgia',
+    phase: 'FY29 (Year 3)',
+    title: 'Expand Innovation and Demonstrate Results',
     description:
-      'Sustain measurable gains in student achievement and graduation outcomes; become a regional magnet for recruiting, developing, and retaining high-quality educators; establish Tift County Schools as a recognized model for rural K–12 innovation and career readiness.',
+      'Launch approved signature programs, scale successful instructional initiatives, demonstrate sustained academic and operational improvement, increase participation in advanced learning, and communicate accomplishments across South Georgia.',
+  },
+  {
+    phase: 'FY30 (Year 4)',
+    title: 'Establish Regional Distinction and Sustain Excellence',
+    description:
+      'Evaluate outcomes against comparable regional school systems, demonstrate measurable improvements in student achievement, strengthen district reputation, institutionalize effective practices, and set priorities for the next cycle.',
+  },
+  {
+    phase: 'FY31 (Year 5)',
+    title: 'Institutionalization',
+    description:
+      'Ensure long-term sustainability of the Blue Devil Innovation Academy, expand career concentrations and paid work-based learning, establish a sustainable funding model, and solidify Tift County Schools as a school system of choice.',
   },
 ];
 
@@ -95,32 +107,34 @@ export function VisionPlanPage() {
         </blockquote>
       </section>
 
-      {/* Proposed Innovative Learning and Career Academy */}
+      {/* Proposed Blue Devil Innovation Academy */}
       <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6 lg:px-8">
         <h2 className="font-serif-display text-2xl font-bold tracking-tight text-[#0F2537] sm:text-3xl">
-          Proposed Innovative Learning and Career Academy
+          Proposed Blue Devil Innovation Academy
         </h2>
 
         <div className="mt-6 grid gap-8 md:grid-cols-2">
           <div className="border border-[#DCD8CF] bg-white p-7 sm:p-8">
             <h3 className="font-serif-display text-xl font-bold text-[#0F2537]">
-              9th-Grade Launch
+              Grades 11–12 &amp; Facility Concept
             </h3>
             <p className="mt-3 text-base leading-relaxed text-stone-600">
-              Begin structured career planning in ninth grade so every student
-              connects academic coursework to real-world pathways early in high
-              school.
+              A distinct educational experience for high school juniors and
+              seniors connecting advanced academics, college credit, industry
+              credentials, and real employment opportunities—with a feasibility
+              focus on repurposing parts of the Eighth Street Facility.
             </p>
           </div>
 
           <div className="border border-[#DCD8CF] bg-white p-7 sm:p-8">
             <h3 className="font-serif-display text-xl font-bold text-[#0F2537]">
-              Responsible AI Across Pathways
+              Four Interconnected Focus Areas
             </h3>
             <p className="mt-3 text-base leading-relaxed text-stone-600">
-              Integrate practical, ethical AI use across four core high-demand
-              sectors: Healthcare, Computer Science, Advanced Manufacturing, and
-              Agriculture.
+              Integrating practical, ethical AI and hands-on learning across
+              four high-demand sectors: Healthcare Sciences, Agriculture &amp;
+              Drone Technology, Artificial Intelligence, and Advanced
+              Manufacturing &amp; Automation.
             </p>
           </div>
         </div>
